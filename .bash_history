@@ -58,3 +58,23 @@ sudo systemctl enable grafana-server
 sudo systemctl start grafana-server
 sudo systemctl enable grafana-server
 sudo systemctl status grafana-server
+cleart
+clear
+git --version
+clear
+git rebase
+cleat
+clear
+git branch branch1
+git config --global user.name santhosh
+git config --global user.email  santhosh@gmail.com
+git init
+git branch
+git checkout main
+git branch branch1
+git branches
+git --help
+git branch 
+git branch branch2
+whoami
+sudo su --
